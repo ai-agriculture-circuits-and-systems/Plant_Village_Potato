@@ -1,0 +1,120 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "search engine",
+    "source": "no_augmentation",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "leaf_info": {
+      "leaf_number": 151.0,
+      "source": "plant_village_classification",
+      "original_filename": "RS_HL 5408.JPG"
+    }
+  },
+  "images": [
+    {
+      "id": 8642178291,
+      "width": 256,
+      "height": 256,
+      "file_name": "image (128).JPG",
+      "size": 20604,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success",
+      "original_filename": "RS_HL 5408.JPG",
+      "pvc_filename": "d50a580b-46bd-47f5-a0bf-8535da774104___RS_HL 5408.JPG"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 2154527302,
+      "image_id": 8642178291,
+      "category_id": 2000000021,
+      "segmentation": [],
+      "area": 249,
+      "bbox": [
+        100,
+        203,
+        62,
+        34
+      ]
+    },
+    {
+      "id": 1062213302,
+      "image_id": 8642178291,
+      "category_id": 2000000021,
+      "segmentation": [],
+      "area": 326,
+      "bbox": [
+        102,
+        133,
+        51,
+        73
+      ]
+    },
+    {
+      "id": 9272128302,
+      "image_id": 8642178291,
+      "category_id": 2000000021,
+      "segmentation": [],
+      "area": 3592,
+      "bbox": [
+        134,
+        0,
+        106,
+        201
+      ]
+    },
+    {
+      "id": 5442267302,
+      "image_id": 8642178291,
+      "category_id": 2000000021,
+      "segmentation": [],
+      "area": 241,
+      "bbox": [
+        80,
+        79,
+        27,
+        36
+      ]
+    },
+    {
+      "id": 5451438302,
+      "image_id": 8642178291,
+      "category_id": 2000000021,
+      "segmentation": [],
+      "area": 115,
+      "bbox": [
+        157,
+        68,
+        34,
+        36
+      ]
+    },
+    {
+      "id": 9317550302,
+      "image_id": 8642178291,
+      "category_id": 2000000021,
+      "segmentation": [],
+      "area": 1041,
+      "bbox": [
+        33,
+        13,
+        74,
+        77
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 2000000021,
+      "name": "healthy",
+      "supercategory": "Potato"
+    }
+  ]
+}

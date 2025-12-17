@@ -1,0 +1,107 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "search engine",
+    "source": "no_augmentation",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "leaf_info": {
+      "leaf_number": 45.0,
+      "source": "plant_village_classification",
+      "original_filename": "RS_Early.B 7001.JPG"
+    }
+  },
+  "images": [
+    {
+      "id": 9492931316,
+      "width": 256,
+      "height": 256,
+      "file_name": "image (250).JPG",
+      "size": 20482,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success",
+      "original_filename": "RS_Early.B 7001.JPG",
+      "pvc_filename": "10c438df-8ed7-4de7-94df-83298ebcf373___RS_Early.B 7001.JPG"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 5335672323,
+      "image_id": 9492931316,
+      "category_id": 2000000020,
+      "segmentation": [],
+      "area": 18191,
+      "bbox": [
+        6,
+        10,
+        241,
+        228
+      ]
+    },
+    {
+      "id": 1348915323,
+      "image_id": 9492931316,
+      "category_id": 2000000020,
+      "segmentation": [],
+      "area": 315,
+      "bbox": [
+        68,
+        175,
+        25,
+        19
+      ]
+    },
+    {
+      "id": 4217421323,
+      "image_id": 9492931316,
+      "category_id": 2000000020,
+      "segmentation": [],
+      "area": 269,
+      "bbox": [
+        123,
+        149,
+        27,
+        20
+      ]
+    },
+    {
+      "id": 1080099323,
+      "image_id": 9492931316,
+      "category_id": 2000000020,
+      "segmentation": [],
+      "area": 587,
+      "bbox": [
+        54,
+        106,
+        37,
+        33
+      ]
+    },
+    {
+      "id": 7391381323,
+      "image_id": 9492931316,
+      "category_id": 2000000020,
+      "segmentation": [],
+      "area": 436,
+      "bbox": [
+        144,
+        52,
+        26,
+        25
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 2000000020,
+      "name": "Early_blight",
+      "supercategory": "Potato"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "search engine",
+    "source": "augmented",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "images": [
+    {
+      "id": 2145966001,
+      "width": 256,
+      "height": 256,
+      "file_name": "image (164).JPG",
+      "size": 13413,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1862265003,
+      "image_id": 2145966001,
+      "category_id": 1000000022,
+      "segmentation": [],
+      "area": 109,
+      "bbox": [
+        220,
+        221,
+        14,
+        17
+      ]
+    },
+    {
+      "id": 5411732003,
+      "image_id": 2145966001,
+      "category_id": 1000000022,
+      "segmentation": [],
+      "area": 1003,
+      "bbox": [
+        38,
+        139,
+        81,
+        80
+      ]
+    },
+    {
+      "id": 7500648003,
+      "image_id": 2145966001,
+      "category_id": 1000000022,
+      "segmentation": [],
+      "area": 249,
+      "bbox": [
+        11,
+        86,
+        37,
+        26
+      ]
+    },
+    {
+      "id": 1571169003,
+      "image_id": 2145966001,
+      "category_id": 1000000022,
+      "segmentation": [],
+      "area": 335,
+      "bbox": [
+        31,
+        60,
+        45,
+        42
+      ]
+    },
+    {
+      "id": 8292085003,
+      "image_id": 2145966001,
+      "category_id": 1000000022,
+      "segmentation": [],
+      "area": 123,
+      "bbox": [
+        15,
+        41,
+        12,
+        18
+      ]
+    },
+    {
+      "id": 9390541003,
+      "image_id": 2145966001,
+      "category_id": 1000000022,
+      "segmentation": [],
+      "area": 181,
+      "bbox": [
+        34,
+        32,
+        29,
+        25
+      ]
+    },
+    {
+      "id": 4067118003,
+      "image_id": 2145966001,
+      "category_id": 1000000022,
+      "segmentation": [],
+      "area": 465,
+      "bbox": [
+        92,
+        0,
+        84,
+        47
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 1000000022,
+      "name": "Late_blight",
+      "supercategory": "Potato"
+    }
+  ]
+}

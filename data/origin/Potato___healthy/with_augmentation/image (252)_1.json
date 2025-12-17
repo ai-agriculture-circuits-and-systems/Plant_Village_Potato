@@ -1,0 +1,61 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "search engine",
+    "source": "augmented",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "images": [
+    {
+      "id": 9230926956,
+      "width": 204,
+      "height": 204,
+      "file_name": "image (252).JPG",
+      "size": 13470,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 4752593958,
+      "image_id": 9230926956,
+      "category_id": 1000000021,
+      "segmentation": [],
+      "area": 4539,
+      "bbox": [
+        0,
+        2,
+        96,
+        186
+      ]
+    },
+    {
+      "id": 1829482958,
+      "image_id": 9230926956,
+      "category_id": 1000000021,
+      "segmentation": [],
+      "area": 551,
+      "bbox": [
+        92,
+        0,
+        32,
+        59
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 1000000021,
+      "name": "healthy",
+      "supercategory": "Potato"
+    }
+  ]
+}

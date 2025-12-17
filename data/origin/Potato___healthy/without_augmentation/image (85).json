@@ -1,0 +1,107 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "search engine",
+    "source": "no_augmentation",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "leaf_info": {
+      "leaf_number": 23.0,
+      "source": "plant_village_classification",
+      "original_filename": "RS_HL 1924.JPG"
+    }
+  },
+  "images": [
+    {
+      "id": 3192704540,
+      "width": 256,
+      "height": 256,
+      "file_name": "image (85).JPG",
+      "size": 23883,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success",
+      "original_filename": "RS_HL 1924.JPG",
+      "pvc_filename": "8665efd2-fa3d-45f8-b1c0-746c99fb7d1e___RS_HL 1924.JPG"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1299316550,
+      "image_id": 3192704540,
+      "category_id": 2000000021,
+      "segmentation": [],
+      "area": 536,
+      "bbox": [
+        5,
+        72,
+        66,
+        174
+      ]
+    },
+    {
+      "id": 7360668550,
+      "image_id": 3192704540,
+      "category_id": 2000000021,
+      "segmentation": [],
+      "area": 273,
+      "bbox": [
+        0,
+        177,
+        9,
+        56
+      ]
+    },
+    {
+      "id": 3453716550,
+      "image_id": 3192704540,
+      "category_id": 2000000021,
+      "segmentation": [],
+      "area": 155,
+      "bbox": [
+        112,
+        202,
+        49,
+        18
+      ]
+    },
+    {
+      "id": 2146016550,
+      "image_id": 3192704540,
+      "category_id": 2000000021,
+      "segmentation": [],
+      "area": 3871,
+      "bbox": [
+        147,
+        40,
+        81,
+        157
+      ]
+    },
+    {
+      "id": 3503413550,
+      "image_id": 3192704540,
+      "category_id": 2000000021,
+      "segmentation": [],
+      "area": 165,
+      "bbox": [
+        198,
+        16,
+        23,
+        16
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 2000000021,
+      "name": "healthy",
+      "supercategory": "Potato"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "search engine",
+    "source": "augmented",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "images": [
+    {
+      "id": 5116094210,
+      "width": 256,
+      "height": 256,
+      "file_name": "image (394).JPG",
+      "size": 15678,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 7871196213,
+      "image_id": 5116094210,
+      "category_id": 1000000022,
+      "segmentation": [],
+      "area": 11628,
+      "bbox": [
+        19,
+        63,
+        206,
+        193
+      ]
+    },
+    {
+      "id": 2057081213,
+      "image_id": 5116094210,
+      "category_id": 1000000022,
+      "segmentation": [],
+      "area": 277,
+      "bbox": [
+        112,
+        99,
+        17,
+        45
+      ]
+    },
+    {
+      "id": 8386248213,
+      "image_id": 5116094210,
+      "category_id": 1000000022,
+      "segmentation": [],
+      "area": 446,
+      "bbox": [
+        93,
+        20,
+        35,
+        66
+      ]
+    },
+    {
+      "id": 3674333213,
+      "image_id": 5116094210,
+      "category_id": 1000000022,
+      "segmentation": [],
+      "area": 269,
+      "bbox": [
+        168,
+        56,
+        45,
+        27
+      ]
+    },
+    {
+      "id": 1639194213,
+      "image_id": 5116094210,
+      "category_id": 1000000022,
+      "segmentation": [],
+      "area": 298,
+      "bbox": [
+        147,
+        34,
+        40,
+        22
+      ]
+    },
+    {
+      "id": 7837706213,
+      "image_id": 5116094210,
+      "category_id": 1000000022,
+      "segmentation": [],
+      "area": 188,
+      "bbox": [
+        42,
+        12,
+        40,
+        13
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 1000000022,
+      "name": "Late_blight",
+      "supercategory": "Potato"
+    }
+  ]
+}

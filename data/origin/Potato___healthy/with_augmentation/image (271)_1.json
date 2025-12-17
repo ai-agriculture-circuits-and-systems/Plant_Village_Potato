@@ -1,0 +1,113 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "search engine",
+    "source": "augmented",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "images": [
+    {
+      "id": 1417088043,
+      "width": 204,
+      "height": 204,
+      "file_name": "image (271).JPG",
+      "size": 15593,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 4330416044,
+      "image_id": 1417088043,
+      "category_id": 1000000021,
+      "segmentation": [],
+      "area": 201,
+      "bbox": [
+        29,
+        181,
+        65,
+        20
+      ]
+    },
+    {
+      "id": 1597300044,
+      "image_id": 1417088043,
+      "category_id": 1000000021,
+      "segmentation": [],
+      "area": 311,
+      "bbox": [
+        0,
+        159,
+        35,
+        22
+      ]
+    },
+    {
+      "id": 5332523044,
+      "image_id": 1417088043,
+      "category_id": 1000000021,
+      "segmentation": [],
+      "area": 372,
+      "bbox": [
+        103,
+        126,
+        35,
+        43
+      ]
+    },
+    {
+      "id": 5166834044,
+      "image_id": 1417088043,
+      "category_id": 1000000021,
+      "segmentation": [],
+      "area": 110,
+      "bbox": [
+        45,
+        103,
+        25,
+        12
+      ]
+    },
+    {
+      "id": 3064018044,
+      "image_id": 1417088043,
+      "category_id": 1000000021,
+      "segmentation": [],
+      "area": 146,
+      "bbox": [
+        51,
+        44,
+        37,
+        40
+      ]
+    },
+    {
+      "id": 5322452044,
+      "image_id": 1417088043,
+      "category_id": 1000000021,
+      "segmentation": [],
+      "area": 750,
+      "bbox": [
+        0,
+        3,
+        93,
+        58
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 1000000021,
+      "name": "healthy",
+      "supercategory": "Potato"
+    }
+  ]
+}

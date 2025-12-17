@@ -1,0 +1,87 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "search engine",
+    "source": "augmented",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "images": [
+    {
+      "id": 1824635963,
+      "width": 256,
+      "height": 256,
+      "file_name": "image (939).JPG",
+      "size": 15356,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 7019254965,
+      "image_id": 1824635963,
+      "category_id": 1000000022,
+      "segmentation": [],
+      "area": 494,
+      "bbox": [
+        112,
+        219,
+        60,
+        25
+      ]
+    },
+    {
+      "id": 9081703965,
+      "image_id": 1824635963,
+      "category_id": 1000000022,
+      "segmentation": [],
+      "area": 15581,
+      "bbox": [
+        22,
+        8,
+        215,
+        211
+      ]
+    },
+    {
+      "id": 3756094965,
+      "image_id": 1824635963,
+      "category_id": 1000000022,
+      "segmentation": [],
+      "area": 109,
+      "bbox": [
+        116,
+        193,
+        15,
+        15
+      ]
+    },
+    {
+      "id": 9373779965,
+      "image_id": 1824635963,
+      "category_id": 1000000022,
+      "segmentation": [],
+      "area": 101,
+      "bbox": [
+        60,
+        49,
+        14,
+        15
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 1000000022,
+      "name": "Late_blight",
+      "supercategory": "Potato"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "search engine",
+    "source": "no_augmentation",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "leaf_info": {
+      "leaf_number": 249.0,
+      "source": "plant_village_classification",
+      "original_filename": "RS_LB 5453.JPG"
+    }
+  },
+  "images": [
+    {
+      "id": 5271186342,
+      "width": 256,
+      "height": 256,
+      "file_name": "image (656).JPG",
+      "size": 14545,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success",
+      "original_filename": "RS_LB 5453.JPG",
+      "pvc_filename": "ae5b08fa-25b7-4006-8b1b-2415356b3847___RS_LB 5453.JPG"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 3444918354,
+      "image_id": 5271186342,
+      "category_id": 2000000022,
+      "segmentation": [],
+      "area": 128,
+      "bbox": [
+        143,
+        229,
+        17,
+        13
+      ]
+    },
+    {
+      "id": 4192359354,
+      "image_id": 5271186342,
+      "category_id": 2000000022,
+      "segmentation": [],
+      "area": 100,
+      "bbox": [
+        230,
+        224,
+        9,
+        16
+      ]
+    },
+    {
+      "id": 1567746354,
+      "image_id": 5271186342,
+      "category_id": 2000000022,
+      "segmentation": [],
+      "area": 7827,
+      "bbox": [
+        69,
+        57,
+        173,
+        137
+      ]
+    },
+    {
+      "id": 2935310354,
+      "image_id": 5271186342,
+      "category_id": 2000000022,
+      "segmentation": [],
+      "area": 1143,
+      "bbox": [
+        26,
+        138,
+        49,
+        43
+      ]
+    },
+    {
+      "id": 8232022354,
+      "image_id": 5271186342,
+      "category_id": 2000000022,
+      "segmentation": [],
+      "area": 659,
+      "bbox": [
+        47,
+        100,
+        29,
+        33
+      ]
+    },
+    {
+      "id": 3801693354,
+      "image_id": 5271186342,
+      "category_id": 2000000022,
+      "segmentation": [],
+      "area": 2713,
+      "bbox": [
+        10,
+        11,
+        187,
+        87
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 2000000022,
+      "name": "Late_blight",
+      "supercategory": "Potato"
+    }
+  ]
+}

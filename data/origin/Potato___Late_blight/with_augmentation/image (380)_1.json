@@ -1,0 +1,74 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "search engine",
+    "source": "augmented",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "images": [
+    {
+      "id": 2497582129,
+      "width": 256,
+      "height": 256,
+      "file_name": "image (380).JPG",
+      "size": 15061,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 8969842131,
+      "image_id": 2497582129,
+      "category_id": 1000000022,
+      "segmentation": [],
+      "area": 869,
+      "bbox": [
+        98,
+        199,
+        79,
+        32
+      ]
+    },
+    {
+      "id": 3434906131,
+      "image_id": 2497582129,
+      "category_id": 1000000022,
+      "segmentation": [],
+      "area": 2502,
+      "bbox": [
+        164,
+        104,
+        63,
+        99
+      ]
+    },
+    {
+      "id": 6273238131,
+      "image_id": 2497582129,
+      "category_id": 1000000022,
+      "segmentation": [],
+      "area": 4035,
+      "bbox": [
+        39,
+        23,
+        172,
+        105
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 1000000022,
+      "name": "Late_blight",
+      "supercategory": "Potato"
+    }
+  ]
+}

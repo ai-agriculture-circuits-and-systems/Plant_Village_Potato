@@ -1,0 +1,113 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "search engine",
+    "source": "augmented",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "images": [
+    {
+      "id": 6442340079,
+      "width": 256,
+      "height": 256,
+      "file_name": "image (48).JPG",
+      "size": 23001,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 9941925082,
+      "image_id": 6442340079,
+      "category_id": 1000000021,
+      "segmentation": [],
+      "area": 203,
+      "bbox": [
+        0,
+        242,
+        32,
+        14
+      ]
+    },
+    {
+      "id": 7901062082,
+      "image_id": 6442340079,
+      "category_id": 1000000021,
+      "segmentation": [],
+      "area": 1663,
+      "bbox": [
+        15,
+        115,
+        132,
+        141
+      ]
+    },
+    {
+      "id": 9073796082,
+      "image_id": 6442340079,
+      "category_id": 1000000021,
+      "segmentation": [],
+      "area": 104,
+      "bbox": [
+        149,
+        192,
+        57,
+        39
+      ]
+    },
+    {
+      "id": 5318451082,
+      "image_id": 6442340079,
+      "category_id": 1000000021,
+      "segmentation": [],
+      "area": 135,
+      "bbox": [
+        206,
+        138,
+        34,
+        52
+      ]
+    },
+    {
+      "id": 1016982082,
+      "image_id": 6442340079,
+      "category_id": 1000000021,
+      "segmentation": [],
+      "area": 176,
+      "bbox": [
+        214,
+        95,
+        25,
+        33
+      ]
+    },
+    {
+      "id": 6046820082,
+      "image_id": 6442340079,
+      "category_id": 1000000021,
+      "segmentation": [],
+      "area": 292,
+      "bbox": [
+        167,
+        20,
+        47,
+        31
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 1000000021,
+      "name": "healthy",
+      "supercategory": "Potato"
+    }
+  ]
+}
