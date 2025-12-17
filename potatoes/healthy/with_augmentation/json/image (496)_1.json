@@ -1,0 +1,100 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "search engine",
+    "source": "augmented",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "images": [
+    {
+      "id": 5267500164,
+      "width": 204,
+      "height": 204,
+      "file_name": "image (496).JPG",
+      "size": 15150,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 4454801166,
+      "image_id": 5267500164,
+      "category_id": 1000000021,
+      "segmentation": [],
+      "area": 297,
+      "bbox": [
+        184,
+        138,
+        20,
+        33
+      ]
+    },
+    {
+      "id": 6112641166,
+      "image_id": 5267500164,
+      "category_id": 1000000021,
+      "segmentation": [],
+      "area": 768,
+      "bbox": [
+        170,
+        41,
+        34,
+        95
+      ]
+    },
+    {
+      "id": 3208709166,
+      "image_id": 5267500164,
+      "category_id": 1000000021,
+      "segmentation": [],
+      "area": 243,
+      "bbox": [
+        157,
+        46,
+        24,
+        54
+      ]
+    },
+    {
+      "id": 3758399166,
+      "image_id": 5267500164,
+      "category_id": 1000000021,
+      "segmentation": [],
+      "area": 190,
+      "bbox": [
+        130,
+        15,
+        38,
+        35
+      ]
+    },
+    {
+      "id": 4644355166,
+      "image_id": 5267500164,
+      "category_id": 1000000021,
+      "segmentation": [],
+      "area": 341,
+      "bbox": [
+        0,
+        0,
+        28,
+        40
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 1000000021,
+      "name": "healthy",
+      "supercategory": "Potato"
+    }
+  ]
+}

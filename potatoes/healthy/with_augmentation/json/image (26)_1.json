@@ -1,0 +1,68 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "search engine",
+    "source": "no_augmentation",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "leaf_info": {
+      "leaf_number": 9.0,
+      "source": "plant_village_classification",
+      "original_filename": "RS_HL 1801.JPG"
+    }
+  },
+  "images": [
+    {
+      "id": 2969561763,
+      "width": 256,
+      "height": 256,
+      "file_name": "image (26).JPG",
+      "size": 16262,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success",
+      "original_filename": "RS_HL 1801.JPG",
+      "pvc_filename": "5df30492-0b54-474d-8883-bba9474ca88f___RS_HL 1801.JPG"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 8114004772,
+      "image_id": 2969561763,
+      "category_id": 2000000021,
+      "segmentation": [],
+      "area": 418,
+      "bbox": [
+        15,
+        71,
+        106,
+        149
+      ]
+    },
+    {
+      "id": 9972244772,
+      "image_id": 2969561763,
+      "category_id": 2000000021,
+      "segmentation": [],
+      "area": 492,
+      "bbox": [
+        95,
+        14,
+        49,
+        35
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 2000000021,
+      "name": "healthy",
+      "supercategory": "Potato"
+    }
+  ]
+}

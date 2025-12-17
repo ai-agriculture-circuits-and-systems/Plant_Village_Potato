@@ -1,0 +1,68 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "search engine",
+    "source": "no_augmentation",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "leaf_info": {
+      "leaf_number": 183.0,
+      "source": "plant_village_classification",
+      "original_filename": "RS_LB 4723.JPG"
+    }
+  },
+  "images": [
+    {
+      "id": 4109528792,
+      "width": 256,
+      "height": 256,
+      "file_name": "image (829).JPG",
+      "size": 14459,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success",
+      "original_filename": "RS_LB 4723.JPG",
+      "pvc_filename": "d879aaf6-d557-4607-b7a0-ecbb3761f152___RS_LB 4723.JPG"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 2484227805,
+      "image_id": 4109528792,
+      "category_id": 2000000022,
+      "segmentation": [],
+      "area": 293,
+      "bbox": [
+        50,
+        209,
+        27,
+        23
+      ]
+    },
+    {
+      "id": 7217260805,
+      "image_id": 4109528792,
+      "category_id": 2000000022,
+      "segmentation": [],
+      "area": 11218,
+      "bbox": [
+        98,
+        3,
+        152,
+        196
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 2000000022,
+      "name": "Late_blight",
+      "supercategory": "Potato"
+    }
+  ]
+}

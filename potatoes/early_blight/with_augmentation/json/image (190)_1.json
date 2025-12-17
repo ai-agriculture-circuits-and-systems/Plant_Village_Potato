@@ -1,0 +1,74 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "search engine",
+    "source": "augmented",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "images": [
+    {
+      "id": 7201430784,
+      "width": 256,
+      "height": 256,
+      "file_name": "image (190).JPG",
+      "size": 16662,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 8766736786,
+      "image_id": 7201430784,
+      "category_id": 1000000020,
+      "segmentation": [],
+      "area": 36533,
+      "bbox": [
+        0,
+        3,
+        239,
+        244
+      ]
+    },
+    {
+      "id": 1068413786,
+      "image_id": 7201430784,
+      "category_id": 1000000020,
+      "segmentation": [],
+      "area": 493,
+      "bbox": [
+        207,
+        75,
+        30,
+        29
+      ]
+    },
+    {
+      "id": 2321862786,
+      "image_id": 7201430784,
+      "category_id": 1000000020,
+      "segmentation": [],
+      "area": 154,
+      "bbox": [
+        184,
+        60,
+        14,
+        16
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 1000000020,
+      "name": "Early_blight",
+      "supercategory": "Potato"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "search engine",
+    "source": "no_augmentation",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "leaf_info": {
+      "leaf_number": 193.0,
+      "source": "plant_village_classification",
+      "original_filename": "RS_Early.B 8366.JPG"
+    }
+  },
+  "images": [
+    {
+      "id": 8560729757,
+      "width": 256,
+      "height": 256,
+      "file_name": "image (906).JPG",
+      "size": 20203,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success",
+      "original_filename": "RS_Early.B 8366.JPG",
+      "pvc_filename": "e912f95d-d159-47bc-b1ed-f0f08c3c391d___RS_Early.B 8366.JPG"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 4246267765,
+      "image_id": 8560729757,
+      "category_id": 2000000020,
+      "segmentation": [],
+      "area": 20527,
+      "bbox": [
+        27,
+        6,
+        229,
+        246
+      ]
+    },
+    {
+      "id": 9444507765,
+      "image_id": 8560729757,
+      "category_id": 2000000020,
+      "segmentation": [],
+      "area": 187,
+      "bbox": [
+        176,
+        188,
+        15,
+        21
+      ]
+    },
+    {
+      "id": 6355331765,
+      "image_id": 8560729757,
+      "category_id": 2000000020,
+      "segmentation": [],
+      "area": 490,
+      "bbox": [
+        164,
+        159,
+        29,
+        33
+      ]
+    },
+    {
+      "id": 5530396765,
+      "image_id": 8560729757,
+      "category_id": 2000000020,
+      "segmentation": [],
+      "area": 372,
+      "bbox": [
+        146,
+        144,
+        19,
+        32
+      ]
+    },
+    {
+      "id": 6915897765,
+      "image_id": 8560729757,
+      "category_id": 2000000020,
+      "segmentation": [],
+      "area": 175,
+      "bbox": [
+        24,
+        96,
+        18,
+        43
+      ]
+    },
+    {
+      "id": 8739100765,
+      "image_id": 8560729757,
+      "category_id": 2000000020,
+      "segmentation": [],
+      "area": 142,
+      "bbox": [
+        162,
+        112,
+        12,
+        13
+      ]
+    },
+    {
+      "id": 3112031765,
+      "image_id": 8560729757,
+      "category_id": 2000000020,
+      "segmentation": [],
+      "area": 155,
+      "bbox": [
+        213,
+        103,
+        23,
+        11
+      ]
+    },
+    {
+      "id": 4471290765,
+      "image_id": 8560729757,
+      "category_id": 2000000020,
+      "segmentation": [],
+      "area": 161,
+      "bbox": [
+        54,
+        51,
+        16,
+        18
+      ]
+    },
+    {
+      "id": 9333123765,
+      "image_id": 8560729757,
+      "category_id": 2000000020,
+      "segmentation": [],
+      "area": 172,
+      "bbox": [
+        24,
+        40,
+        30,
+        15
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 2000000020,
+      "name": "Early_blight",
+      "supercategory": "Potato"
+    }
+  ]
+}

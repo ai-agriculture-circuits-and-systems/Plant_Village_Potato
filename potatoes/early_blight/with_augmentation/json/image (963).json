@@ -1,0 +1,139 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "search engine",
+    "source": "augmented",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "images": [
+    {
+      "id": 6418618007,
+      "width": 256,
+      "height": 256,
+      "file_name": "image (963).JPG",
+      "size": 22342,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1932128009,
+      "image_id": 6418618007,
+      "category_id": 1000000020,
+      "segmentation": [],
+      "area": 16631,
+      "bbox": [
+        23,
+        0,
+        229,
+        256
+      ]
+    },
+    {
+      "id": 5534132009,
+      "image_id": 6418618007,
+      "category_id": 1000000020,
+      "segmentation": [],
+      "area": 498,
+      "bbox": [
+        104,
+        147,
+        46,
+        24
+      ]
+    },
+    {
+      "id": 3163182009,
+      "image_id": 6418618007,
+      "category_id": 1000000020,
+      "segmentation": [],
+      "area": 192,
+      "bbox": [
+        149,
+        140,
+        17,
+        20
+      ]
+    },
+    {
+      "id": 3758824009,
+      "image_id": 6418618007,
+      "category_id": 1000000020,
+      "segmentation": [],
+      "area": 108,
+      "bbox": [
+        199,
+        132,
+        15,
+        12
+      ]
+    },
+    {
+      "id": 9111316009,
+      "image_id": 6418618007,
+      "category_id": 1000000020,
+      "segmentation": [],
+      "area": 137,
+      "bbox": [
+        177,
+        115,
+        16,
+        15
+      ]
+    },
+    {
+      "id": 6377671009,
+      "image_id": 6418618007,
+      "category_id": 1000000020,
+      "segmentation": [],
+      "area": 202,
+      "bbox": [
+        27,
+        88,
+        17,
+        25
+      ]
+    },
+    {
+      "id": 3318456009,
+      "image_id": 6418618007,
+      "category_id": 1000000020,
+      "segmentation": [],
+      "area": 117,
+      "bbox": [
+        102,
+        63,
+        14,
+        14
+      ]
+    },
+    {
+      "id": 1480671009,
+      "image_id": 6418618007,
+      "category_id": 1000000020,
+      "segmentation": [],
+      "area": 138,
+      "bbox": [
+        130,
+        36,
+        18,
+        14
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 1000000020,
+      "name": "Early_blight",
+      "supercategory": "Potato"
+    }
+  ]
+}

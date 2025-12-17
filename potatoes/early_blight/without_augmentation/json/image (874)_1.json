@@ -1,0 +1,68 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "search engine",
+    "source": "no_augmentation",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "leaf_info": {
+      "leaf_number": 152.0,
+      "source": "plant_village_classification",
+      "original_filename": "RS_Early.B 7917.JPG"
+    }
+  },
+  "images": [
+    {
+      "id": 7217613308,
+      "width": 256,
+      "height": 256,
+      "file_name": "image (874).JPG",
+      "size": 20705,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success",
+      "original_filename": "RS_Early.B 7917.JPG",
+      "pvc_filename": "de44f09b-b207-4805-8970-2999f9c2dc7c___RS_Early.B 7917.JPG"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 3692353317,
+      "image_id": 7217613308,
+      "category_id": 2000000020,
+      "segmentation": [],
+      "area": 28801,
+      "bbox": [
+        6,
+        3,
+        240,
+        248
+      ]
+    },
+    {
+      "id": 5553805317,
+      "image_id": 7217613308,
+      "category_id": 2000000020,
+      "segmentation": [],
+      "area": 181,
+      "bbox": [
+        182,
+        96,
+        16,
+        13
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 2000000020,
+      "name": "Early_blight",
+      "supercategory": "Potato"
+    }
+  ]
+}

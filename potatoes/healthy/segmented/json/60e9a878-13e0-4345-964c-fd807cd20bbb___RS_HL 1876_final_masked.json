@@ -1,0 +1,41 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "search engine",
+    "source": "no_augmentation",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "leaf_info": {
+      "leaf_number": 1.0,
+      "source": "plant_village_classification",
+      "original_filename": "RS_HL 1876_final_masked.jpg"
+    }
+  },
+  "images": [
+    {
+      "id": 2662285986,
+      "width": 256,
+      "height": 256,
+      "file_name": "60e9a878-13e0-4345-964c-fd807cd20bbb___RS_HL 1876_final_masked.jpg",
+      "size": 13342,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success",
+      "original_filename": "RS_HL 1876_final_masked.jpg",
+      "pvc_filename": "60e9a878-13e0-4345-964c-fd807cd20bbb___RS_HL 1876_final_masked.jpg"
+    }
+  ],
+  "annotations": [],
+  "categories": [
+    {
+      "id": 2000000001,
+      "name": "healthy",
+      "supercategory": "Potato"
+    }
+  ]
+}

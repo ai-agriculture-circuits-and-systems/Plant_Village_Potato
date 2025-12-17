@@ -1,0 +1,126 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "search engine",
+    "source": "augmented",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "images": [
+    {
+      "id": 5712330074,
+      "width": 204,
+      "height": 204,
+      "file_name": "image (479).JPG",
+      "size": 15227,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 4819493077,
+      "image_id": 5712330074,
+      "category_id": 1000000021,
+      "segmentation": [],
+      "area": 393,
+      "bbox": [
+        86,
+        160,
+        47,
+        44
+      ]
+    },
+    {
+      "id": 4779211077,
+      "image_id": 5712330074,
+      "category_id": 1000000021,
+      "segmentation": [],
+      "area": 5547,
+      "bbox": [
+        108,
+        5,
+        96,
+        199
+      ]
+    },
+    {
+      "id": 8983225077,
+      "image_id": 5712330074,
+      "category_id": 1000000021,
+      "segmentation": [],
+      "area": 259,
+      "bbox": [
+        68,
+        130,
+        34,
+        49
+      ]
+    },
+    {
+      "id": 3883053077,
+      "image_id": 5712330074,
+      "category_id": 1000000021,
+      "segmentation": [],
+      "area": 105,
+      "bbox": [
+        67,
+        95,
+        21,
+        26
+      ]
+    },
+    {
+      "id": 6974312077,
+      "image_id": 5712330074,
+      "category_id": 1000000021,
+      "segmentation": [],
+      "area": 102,
+      "bbox": [
+        64,
+        77,
+        20,
+        18
+      ]
+    },
+    {
+      "id": 5604611077,
+      "image_id": 5712330074,
+      "category_id": 1000000021,
+      "segmentation": [],
+      "area": 111,
+      "bbox": [
+        57,
+        56,
+        22,
+        21
+      ]
+    },
+    {
+      "id": 1588034077,
+      "image_id": 5712330074,
+      "category_id": 1000000021,
+      "segmentation": [],
+      "area": 138,
+      "bbox": [
+        44,
+        0,
+        26,
+        13
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 1000000021,
+      "name": "healthy",
+      "supercategory": "Potato"
+    }
+  ]
+}
